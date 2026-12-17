@@ -13,6 +13,13 @@ const CAR = [
   ['c5-perro-o-elefante', 'Carrusel 5 · ¿Perro o elefante?', '5 láminas: pregunta, equipo perro, equipo elefante, votación numerada para comentar y cierre a WhatsApp.'],
 ];
 const reels = ls('reels', /\.mp4$/);
+const ads = ls('video-anuncios', /\.mp4$/);
+const ADS = [
+  ['ea_ad-navidad-a-abre-esperanza', 'Navidad A · abre con Esperanza', '18 s. Pincel en primer plano, sus manos, ella pintando, giro del Árbol y de la Media Luna, cierre con precio y WhatsApp.'],
+  ['ea_ad-navidad-b-abre-pieza', 'Navidad B · abre con la pieza', '16,3 s. El Árbol girando, luego Esperanza pintando, giro de la Media Luna y el mismo cierre.'],
+  ['ea_ad-perros', 'Prueba A/B · Perros', '16,3 s. Esperanza pintando, giro del Perro Sentado, Galgo, cierre $190.000.'],
+  ['ea_ad-elefantes', 'Prueba A/B · Elefantes', '16,3 s. Esperanza pintando, giro del Elefante Multicolor, Elefante, cierre desde $147.500.'],
+];
 let h = `<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Esperanza Arcila · Ronda 2 · Navidad y perros contra elefantes · dic 2026</title>
 <style>
@@ -46,6 +53,9 @@ label{font:700 15px Manrope;cursor:pointer;display:inline-flex;gap:8px;align-ite
 <h1>Navidad y <i>perro contra elefante</i></h1>
 <p class="lead">Contenidos orgánicos para la semana del 18 al 24 de diciembre: el Árbol de Navidad y la Media Luna Navideña ($127.500 cada uno, entrega en mano el 23 y 24 en Cajicá, Chía y Bogotá) y la prueba de perros (Perro Sentado y Galgo, $190.000) contra elefantes (Elefante $150.000 y Elefante Multicolor $147.500). Acompañan los anuncios pagados de la sesión de anuncios, no los reemplazan. Captions, stickers y respuestas rápidas en <a href="CAPTIONS.md">CAPTIONS.md</a>. Borrador de We Rock: nada se publica sin el OK de David y de Esperanza.</p>
 <div class="warn"><b>Por confirmar en el comité:</b> la fecha límite de pedidos con entrega en mano (propuesta: ${FECHA_LIMITE.corta}, ${FECHA_LIMITE.hora.replace(/ /g, ' ')}, solo aparece en la historia 02) y cuántos cupos de pedido puede pintar Esperanza antes del 23. Las figuras se pintan a pedido: no hay inventario, el ángulo es «pintada a pedido, cupos limitados».</div>
+<h2>Video-anuncios para Meta · 4:5 y 9:16</h2>
+<p class="meta">Para la pauta. Abren con Esperanza pintando en primer plano (tomas reales, revelado cálido), cortan al compás de la música y rematan con el giro 360 de la pieza, el precio y «Escríbeme por WhatsApp», que se sostiene más de 3 segundos. Perros y elefantes son la prueba A/B: misma estructura, solo cambia el animal. Detalles en <a href="video-anuncios/LEEME.md">video-anuncios/LEEME.md</a>.</p>
+<div class="grid v">${ADS.map(([s, t, d]) => ['4x5', '9x16'].filter(f => ads.includes(`${s}_${f}.mp4`)).map(f => `<div class="box"><video controls preload="none" playsinline poster="video-anuncios/${s}_${f}.jpg" src="video-anuncios/${s}_${f}.mp4"></video><h3>${t} · ${f.replace('x', ':')}</h3><p class="meta">${d}<br>${s}_${f}.mp4 · ${mb('video-anuncios/' + s + '_' + f + '.mp4')}</p></div>`).join('')).join('')}</div>
 <h2>Reels 9:16</h2>
 <p class="meta">MP4 H.264, 1080 × 1920, 30 cuadros por segundo, AAC 48 kHz, sin voz clonada. Texto dentro de la zona segura (fuera del 14 % de arriba y del 20 % de abajo). Música: Meta Sound Collection.</p>
 <div class="grid v">`;

@@ -1,0 +1,86 @@
+{
+ "ea_ad-navidad-b-abre-pieza_4x5": [
+  {
+   "t": 2.37,
+   "minFont": 38,
+   "errores": []
+  },
+  {
+   "t": 3.23,
+   "minFont": 62,
+   "errores": []
+  },
+  {
+   "t": 4.09,
+   "minFont": 62,
+   "errores": []
+  },
+  {
+   "t": 4.94,
+   "minFont": 62,
+   "errores": []
+  },
+  {
+   "t": 6.66,
+   "minFont": 100,
+   "errores": []
+  },
+  {
+   "t": 7.51,
+   "minFont": 96,
+   "errores": []
+  },
+  {
+   "t": 10.94,
+   "minFont": 38,
+   "errores": []
+  },
+  {
+   "t": 16.09,
+   "minFont": 36,
+   "errores": []
+  }
+ ],
+ "ea_ad-navidad-b-abre-pieza_9x16": [
+  {
+   "t": 2.37,
+   "minFont": 38,
+   "errores": []
+  },
+  {
+   "t": 3.23,
+   "minFont": 62,
+   "errores": []
+  },
+  {
+   "t": 4.09,
+   "minFont": 62,
+   "errores": []
+  },
+  {
+   "t": 4.94,
+   "minFont": 62,
+   "errores": []
+  },
+  {
+   "t": 6.66,
+   "minFont": 100,
+   "errores": []
+  },
+  {
+   "t": 7.51,
+   "minFont": 96,
+   "errores": []
+  },
+  {
+   "t": 10.94,
+   "minFont": 38,
+   "errores": []
+  },
+  {
+   "t": 16.09,
+   "minFont": 36,
+   "errores": []
+  }
+ ]
+}

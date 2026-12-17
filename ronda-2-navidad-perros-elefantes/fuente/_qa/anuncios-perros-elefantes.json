@@ -1,0 +1,150 @@
+{
+ "ea_ad-perros_4x5": [
+  {
+   "t": 1.68,
+   "minFont": 62,
+   "errores": []
+  },
+  {
+   "t": 2.31,
+   "minFont": 62,
+   "errores": []
+  },
+  {
+   "t": 2.93,
+   "minFont": 62,
+   "errores": []
+  },
+  {
+   "t": 4.19,
+   "minFont": 100,
+   "errores": []
+  },
+  {
+   "t": 7.95,
+   "minFont": 32,
+   "errores": []
+  },
+  {
+   "t": 10.45,
+   "minFont": 32,
+   "errores": []
+  },
+  {
+   "t": 16.09,
+   "minFont": 36,
+   "errores": []
+  }
+ ],
+ "ea_ad-perros_9x16": [
+  {
+   "t": 1.68,
+   "minFont": 62,
+   "errores": []
+  },
+  {
+   "t": 2.31,
+   "minFont": 62,
+   "errores": []
+  },
+  {
+   "t": 2.93,
+   "minFont": 62,
+   "errores": []
+  },
+  {
+   "t": 4.19,
+   "minFont": 100,
+   "errores": []
+  },
+  {
+   "t": 7.95,
+   "minFont": 32,
+   "errores": []
+  },
+  {
+   "t": 10.45,
+   "minFont": 32,
+   "errores": []
+  },
+  {
+   "t": 16.09,
+   "minFont": 36,
+   "errores": []
+  }
+ ],
+ "ea_ad-elefantes_4x5": [
+  {
+   "t": 1.68,
+   "minFont": 62,
+   "errores": []
+  },
+  {
+   "t": 2.31,
+   "minFont": 62,
+   "errores": []
+  },
+  {
+   "t": 2.93,
+   "minFont": 62,
+   "errores": []
+  },
+  {
+   "t": 4.19,
+   "minFont": 100,
+   "errores": []
+  },
+  {
+   "t": 7.95,
+   "minFont": 32,
+   "errores": []
+  },
+  {
+   "t": 10.45,
+   "minFont": 32,
+   "errores": []
+  },
+  {
+   "t": 16.09,
+   "minFont": 36,
+   "errores": []
+  }
+ ],
+ "ea_ad-elefantes_9x16": [
+  {
+   "t": 1.68,
+   "minFont": 62,
+   "errores": []
+  },
+  {
+   "t": 2.31,
+   "minFont": 62,
+   "errores": []
+  },
+  {
+   "t": 2.93,
+   "minFont": 62,
+   "errores": []
+  },
+  {
+   "t": 4.19,
+   "minFont": 100,
+   "errores": []
+  },
+  {
+   "t": 7.95,
+   "minFont": 32,
+   "errores": []
+  },
+  {
+   "t": 10.45,
+   "minFont": 32,
+   "errores": []
+  },
+  {
+   "t": 16.09,
+   "minFont": 36,
+   "errores": []
+  }
+ ]
+}
