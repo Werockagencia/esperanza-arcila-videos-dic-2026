@@ -51,6 +51,7 @@ ul{margin:8px 0 0 20px}
 <h1>Videos, carruseles y fotos <i>de venta</i></h1>
 <p class="lead">Piezas para la campaña "Un regalo que empieza el año" (19 al 31 de diciembre) y para enero. Mismos precios y mensajes que los anuncios estáticos de <code>anuncios-libreta-dic-2026</code>: libreta $45.000, combos $155.000, $175.000, $193.000 y $193.000, 22 unidades, llegan el 23 de diciembre, entrega en mano el 23 y 24 en Cajicá, Chía y Bogotá, resto del país la primera semana de enero. Borrador interno de We Rock: nada se publica sin el OK de David y de Esperanza.</p>
 <div class="warn"><b>Por confirmar con Esperanza en el comité:</b> el precio de $45.000 para las 22 (la tienda tiene $45.000 y $55.000 según las hojas), los precios redondos de los combos y si hay figuras listas para entregar el 23 y 24. Si algo cambia, se regenera todo con un comando (ver README).</div>
+<div class="warn" style="border-color:#5C1F2E"><b>Nuevo, 17 de diciembre:</b> <a href="ronda-2-navidad-perros-elefantes/index.html">Ronda 2 · Navidad y perro contra elefante</a>. Contenido orgánico con las figuras pintadas a mano (Árbol de Navidad, Media Luna, perros y elefantes), porque las libretas llegan el 23.</div>
 <h2>Videos verticales 9:16 y 4:5</h2>
 <p class="meta">MP4 H.264, 1080 × 1920 y 1080 × 1350, 30 cuadros por segundo, AAC 48 kHz, listos para Meta. Texto dentro de la zona segura (fuera del 14 % de arriba y del 20 % de abajo en 9:16). Música: Meta Sound Collection.</p>
 <div class="grid v">`;

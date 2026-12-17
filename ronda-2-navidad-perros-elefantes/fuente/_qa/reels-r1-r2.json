@@ -1,0 +1,61 @@
+{
+ "ea_reel-01-navidad-hecho-a-mano": [
+  {
+   "t": 2.95,
+   "minFont": 64,
+   "errores": []
+  },
+  {
+   "t": 6.95,
+   "minFont": 38,
+   "errores": []
+  },
+  {
+   "t": 10.95,
+   "minFont": 38,
+   "errores": []
+  },
+  {
+   "t": 13.95,
+   "minFont": 32,
+   "errores": []
+  },
+  {
+   "t": 17.75,
+   "minFont": 38,
+   "errores": []
+  }
+ ],
+ "ea_reel-02-perro-o-elefante": [
+  {
+   "t": 2.75,
+   "minFont": 60,
+   "errores": []
+  },
+  {
+   "t": 6.15,
+   "minFont": 32,
+   "errores": []
+  },
+  {
+   "t": 9.35,
+   "minFont": 32,
+   "errores": []
+  },
+  {
+   "t": 12.55,
+   "minFont": 32,
+   "errores": []
+  },
+  {
+   "t": 15.35,
+   "minFont": 32,
+   "errores": []
+  },
+  {
+   "t": 18.75,
+   "minFont": 38,
+   "errores": []
+  }
+ ]
+}

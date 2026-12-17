@@ -11,3 +11,8 @@ videos/*DEMO*
 *.wav
 *.ogg
 fuente/_qa/demo-label.png
+# Ronda 2: regenerables
+ronda-2-navidad-perros-elefantes/fuente/_html/
+ronda-2-navidad-perros-elefantes/fuente/_raw-*.mp4
+ronda-2-navidad-perros-elefantes/fuente/_*.log
+ronda-2-navidad-perros-elefantes/fuente/_qa/*.jpg
