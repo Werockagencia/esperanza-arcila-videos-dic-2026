@@ -77,7 +77,7 @@ function c4() {
     el('h', 'Entrega en mano <i>el 23 y 24.</i>', { left: 64, top: 610, width: 960, 'font-size': 92, color: C.cream }) +
     list(['Cajicá, Chía y Bogotá', 'Fuera de la Sabana, envío en enero como regalo de Año Nuevo'], 64, 820, 960, C.cream, [C.teal, C.yellow]) +
     at(64, 1010, wa('Escríbeme por WhatsApp', C.tealD, C.cream)) +
-    el('tx', 'Te digo cuáles tengo listas hoy.', { left: 64, top: 1150, color: C.cream, opacity: .92 }) +
+    el('tx', 'La pinto para ti. Cupos limitados para Navidad.', { left: 64, top: 1150, width: 950, color: C.cream, opacity: .92 }) +
     el('tx', `${money(P.arbol.p)} cada una`, { left: 64, top: 1230, 'font-size': 36, color: C.gold }));
   return S;
 }
@@ -121,7 +121,7 @@ function c5() {
     brand(64, 56, C.cream) + cnt(5, N, C.cream) +
     figuraW('perro-01', 175, 470, 250, -3) + figuraW('galgo-01', 420, 470, 230, 2) + figuraW('elefante-02', 655, 470, 200, -2) + figuraW('multicolor-01', 890, 470, 240, 3) +
     el('h', 'Escríbeme <i>perro</i> o <i>elefante.</i>', { left: 64, top: 530, width: 960, 'font-size': 92, color: C.cream }) +
-    el('tx', 'Te muestro la pieza por todos sus lados y te digo si está lista o el día en que te la entrego.', { left: 64, top: 740, width: 950, color: C.cream, opacity: .92 }) +
+    el('tx', 'La pinto a pedido: te muestro la pieza por todos sus lados y te digo el día en que te la entrego.', { left: 64, top: 740, width: 950, color: C.cream, opacity: .92 }) +
     at(64, 950, wa('Escríbeme por WhatsApp', C.tealD, C.cream)) +
     el('tx', 'Pintadas a mano en Cajicá · certificado firmado', { left: 64, top: 1110, width: 950, 'font-size': 36, color: C.gold }));
   return S;
@@ -144,7 +144,8 @@ function historias(g) {
     el('note', 'entrega en mano el 23 y 24', { left: 64, top: 300, 'font-size': 60, color: C.gold }) +
     el('h', 'Última semana <i>para pedir.</i>', { left: 64, top: 372, width: 960, 'font-size': 110, color: C.cream }) +
     el('tx', `Pedidos hasta el ${FECHA_LIMITE.corta}, ${FECHA_LIMITE.hora}`, { left: 64, top: 610, width: 940, 'font-size': 44, color: C.cream }) +
-    figura('arbol-01', 360, 1220, 460, -3) + figura('luna-01', 770, 1220, 350, 3) +
+    el('tx', 'Las pinto a pedido. Cupos limitados.', { left: 64, top: 740, width: 940, 'font-size': 40, color: C.gold }) +
+    figura('arbol-01', 360, 1230, 400, -3) + figura('luna-01', 770, 1230, 310, 3) +
     stk(g, 140, 1270, 800, 240, 'Sticker de CUENTA REGRESIVA<br>' + FECHA_LIMITE.corta + ', ' + FECHA_LIMITE.hora)]);
   out.push(['ea_historia-03-navidad-whatsapp', fondo({ tex: 'mar', light: true, spot: [540, 900, 1200], H }) +
     comma(-170, 300, 400, 14, C.teal, .85) + spark(980, 640, 44, C.wine) +

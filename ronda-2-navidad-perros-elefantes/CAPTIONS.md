@@ -4,7 +4,7 @@ Borrador de We Rock del 17 de diciembre de 2026, para el OK de David y de Espera
 Voz de Esperanza: primera persona y tuteo con sus clientas, como en la parrilla. Los captions cierran con WhatsApp y con la fórmula de la parrilla ("los dos enlaces están en el perfil"), sin escribir el número.
 
 **Antes de publicar**
-1. Publicar solo las piezas que Esperanza tenga pintadas y listas hoy. Las figuras se pintan por pedido (5 a 8 días hábiles): lo que no esté hecho no llega al 24.
+1. Esperanza pinta a pedido: no hay figuras «listas» ni inventario. Ningún texto promete existencias; el ángulo es «pintada a pedido, cupos limitados». Las piezas de la campaña son las que escogió David: Árbol, Media Luna, perros y elefantes. Confirmar en el comité cuántos cupos puede pintar antes del 23.
 2. La fecha límite de pedidos (**martes 22 de diciembre, 6 p. m.**) es una **propuesta por confirmar en el comité**. Solo aparece en la historia 02 y en su caption. Si cambia, se ajusta en `fuente/r2.mjs` y se regenera esa historia.
 3. Los precios son los de la tienda en vivo el 17 de diciembre: Árbol de Navidad $127.500, Media Luna Navideña $127.500, Perro Sentado $190.000, Galgo $190.000, Elefante $150.000 y Elefante Multicolor $147.500.
 4. Estas piezas son orgánicas y acompañan la prueba pagada de perros contra elefantes, pero no la reemplazan. Los comentarios y mensajes que lleguen por aquí se anotan aparte de los que lleguen por anuncios.
@@ -27,7 +27,7 @@ Cada una lleva su base para exhibirla, su certificado de autenticidad firmado po
 
 Las entrego en mano el 23 y el 24 de diciembre en Cajicá, Chía y Bogotá. Si estás fuera de la Sabana, te la envío en enero como regalo de Año Nuevo.
 
-Escríbeme por WhatsApp y te digo cuáles tengo listas hoy (los dos enlaces están en el perfil).
+Escríbeme por WhatsApp y la pinto para ti. Los cupos para Navidad son limitados (los dos enlaces están en el perfil).
 
 #EsperanzaArcila #NavidadHechaAMano #RegalosDeNavidad #DecoraciónNavideña #HechoEnColombia #Cajicá
 
@@ -41,7 +41,7 @@ Escríbeme por WhatsApp y te digo cuáles tengo listas hoy (los dos enlaces est�
 4. Detalle de las ramas pintadas del árbol y su parte de atrás con puntos dorados.
 5. Media Luna Navideña de madera con guirnalda roja y verde sobre fondo azul de noche, 127.500 pesos.
 6. Lista de lo que incluye la compra: obra original, certificado firmado, base y empaque.
-7. Entrega en mano el 23 y 24 en Cajicá, Chía y Bogotá, con el botón Escríbeme por WhatsApp.
+7. Entrega en mano el 23 y 24 en Cajicá, Chía y Bogotá, con el botón Escríbeme por WhatsApp y el texto La pinto para ti, cupos limitados para Navidad.
 
 ---
 
@@ -52,20 +52,16 @@ Archivos: `carruseles/c5-perro-o-elefante/ea_c5-perro-o-elefante_01.jpg` a `_05.
 
 ¿Perro o elefante? Te pregunto en serio.
 
-Estoy decidiendo qué pintar para enero y quiero saber cuál te gusta más.
-
 1. Perro Sentado · $190.000
 2. Galgo · $190.000
 3. Elefante · $150.000
 4. Elefante Multicolor · $147.500
 
-Cuéntame en los comentarios con el número. Y si alguno ya tiene lugar en tu casa, escríbeme por WhatsApp con la palabra PERRO o ELEFANTE: te lo muestro por todos sus lados y te digo si está listo o el día en que te lo entrego (los dos enlaces están en el perfil).
+Cuéntame en los comentarios con el número. Y si alguno ya tiene lugar en tu casa, escríbeme por WhatsApp con la palabra PERRO o ELEFANTE: te lo muestro por todos sus lados y te digo el día en que te lo entrego. Lo pinto a pedido, solo para ti (los dos enlaces están en el perfil).
 
 Todos van pintados a mano en Cajicá y con certificado firmado.
 
 #EsperanzaArcila #ArteHechoAMano #DecoraciónConArte #RegalosConSignificado #HechoEnColombia #Cajicá
-
-> Nota para David: la frase "estoy decidiendo qué pintar para enero" solo va si Esperanza la confirma. Si no, se borra esa línea y el caption sigue igual.
 
 **Versión corta (Facebook)**
 ¿Perro o elefante? Comenta el número del que pondrías en tu casa. Pintados a mano en Cajicá, desde $147.500.
@@ -88,7 +84,7 @@ Así se ven de verdad: por delante, por detrás y por los lados.
 
 El Árbol de Navidad y la Media Luna Navideña, pintados a mano por mí en Cajicá. $127.500 cada uno, con base, certificado firmado y empaque protegido.
 
-Entrega en mano el 23 y 24 de diciembre en Cajicá, Chía y Bogotá. Escríbeme por WhatsApp y te digo cuáles tengo listos hoy (los dos enlaces están en el perfil).
+Entrega en mano el 23 y 24 de diciembre en Cajicá, Chía y Bogotá. Los pinto a pedido y los cupos para Navidad son limitados: escríbeme por WhatsApp (los dos enlaces están en el perfil).
 
 #EsperanzaArcila #NavidadHechaAMano #RegalosDeNavidad #HechoEnColombia #Cajicá
 
@@ -105,7 +101,7 @@ Equipo perro o equipo elefante. Comenta cuál.
 
 Perro Sentado $190.000 · Galgo $190.000 · Elefante $150.000 · Elefante Multicolor $147.500. Todos pintados a mano en Cajicá, con certificado firmado.
 
-Si ya elegiste, escríbeme por WhatsApp con la palabra PERRO o ELEFANTE y te digo cuál tengo listo (los dos enlaces están en el perfil).
+Si ya elegiste, escríbeme por WhatsApp con la palabra PERRO o ELEFANTE: lo pinto a pedido para ti y te digo el día de entrega (los dos enlaces están en el perfil).
 
 #EsperanzaArcila #ArteHechoAMano #DecoraciónConArte #HechoEnColombia #Cajicá
 
@@ -127,5 +123,5 @@ Archivos en `historias/`. En `historias/guia-stickers/` está cada historia con 
 
 **Respuestas rápidas para los mensajes que lleguen** (Esperanza las copia y pega)
 
-- A quien vota en la encuesta de Navidad: "¡Gracias por votar! Si quieres el Árbol o la Media Luna para regalar, te lo entrego en mano el 23 o el 24 en Cajicá, Chía o Bogotá. ¿Te muestro el que tengo listo?"
-- A quien escribe PERRO o ELEFANTE: "¡Qué bueno que te gustó! Te mando fotos por todos sus lados. Si está pintado te digo cuándo te lo entrego, y si no, te digo el día exacto antes de que pagues."
+- A quien vota en la encuesta de Navidad: "¡Gracias por votar! Si quieres el Árbol o la Media Luna para regalar, te lo entrego en mano el 23 o el 24 en Cajicá, Chía o Bogotá. Los pinto a pedido y los cupos para Navidad son limitados. ¿Te aparto uno?"
+- A quien escribe PERRO o ELEFANTE: "¡Qué bueno que te gustó! Te mando fotos por todos sus lados. Lo pinto a pedido para ti y te digo el día exacto de entrega antes de que pagues."

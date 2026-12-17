@@ -1,0 +1,29 @@
+{
+ "ea_reel-01-navidad-hecho-a-mano": [
+  {
+   "t": 2.95,
+   "minFont": 64,
+   "errores": []
+  },
+  {
+   "t": 6.95,
+   "minFont": 38,
+   "errores": []
+  },
+  {
+   "t": 10.95,
+   "minFont": 38,
+   "errores": []
+  },
+  {
+   "t": 13.95,
+   "minFont": 32,
+   "errores": []
+  },
+  {
+   "t": 17.75,
+   "minFont": 38,
+   "errores": []
+  }
+ ]
+}

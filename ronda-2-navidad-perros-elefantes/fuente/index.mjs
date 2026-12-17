@@ -45,7 +45,7 @@ label{font:700 15px Manrope;cursor:pointer;display:inline-flex;gap:8px;align-ite
 <div class="k">Esperanza Arcila · ronda 2 · contenido orgánico · 17 de diciembre de 2026</div>
 <h1>Navidad y <i>perro contra elefante</i></h1>
 <p class="lead">Contenidos orgánicos para la semana del 18 al 24 de diciembre: el Árbol de Navidad y la Media Luna Navideña ($127.500 cada uno, entrega en mano el 23 y 24 en Cajicá, Chía y Bogotá) y la prueba de perros (Perro Sentado y Galgo, $190.000) contra elefantes (Elefante $150.000 y Elefante Multicolor $147.500). Acompañan los anuncios pagados de la sesión de anuncios, no los reemplazan. Captions, stickers y respuestas rápidas en <a href="CAPTIONS.md">CAPTIONS.md</a>. Borrador de We Rock: nada se publica sin el OK de David y de Esperanza.</p>
-<div class="warn"><b>Por confirmar en el comité:</b> la fecha límite de pedidos con entrega en mano (propuesta: ${FECHA_LIMITE.corta}, ${FECHA_LIMITE.hora.replace(/ /g, ' ')}, solo aparece en la historia 02) y qué piezas están pintadas y listas hoy. Solo se publica lo que existe: las figuras se pintan por pedido en 5 a 8 días hábiles.</div>
+<div class="warn"><b>Por confirmar en el comité:</b> la fecha límite de pedidos con entrega en mano (propuesta: ${FECHA_LIMITE.corta}, ${FECHA_LIMITE.hora.replace(/ /g, ' ')}, solo aparece en la historia 02) y cuántos cupos de pedido puede pintar Esperanza antes del 23. Las figuras se pintan a pedido: no hay inventario, el ángulo es «pintada a pedido, cupos limitados».</div>
 <h2>Reels 9:16</h2>
 <p class="meta">MP4 H.264, 1080 × 1920, 30 cuadros por segundo, AAC 48 kHz, sin voz clonada. Texto dentro de la zona segura (fuera del 14 % de arriba y del 20 % de abajo). Música: Meta Sound Collection.</p>
 <div class="grid v">`;
