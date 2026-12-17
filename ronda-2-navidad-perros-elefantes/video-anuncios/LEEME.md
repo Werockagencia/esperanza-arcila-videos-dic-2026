@@ -74,3 +74,10 @@ Voz nivelada a −16 LUFS, Lofi Jingle Bells muy bajo debajo y arriba en el cier
 | Anuncio de Navidad anterior con su voz | `Reels\Navidad-ad\navidad-v3-corto-b2c.mp4` y `-b2b` | 56 s | Navidad en familia; nombra Papá Noel y renos, que no están en esta campaña | Sirve, pero es largo y no trae precio ni el ángulo «a pedido» |
 
 No hay grabación en la que diga el precio, «pinto a pedido» ni «escríbeme». Para eso están los guiones de la sección «Para grabar» de la galería del comité.
+
+## Esperanza te lo cuenta (28 s, ligado a la estrategia)
+`ea_ad-esperanza-te-lo-cuenta_4x5.mp4` / `_9x16.mp4`. Generador: `fuente/te-lo-cuenta.mjs`. Lo pidió David en el comité del 17 de diciembre.
+
+Ella «habla» en texto, en primera persona, con subtítulos grandes al ritmo. Va sin voz clonada y con música suave. Su voz real grabada no dice este texto (precio, cupos, perro o elefante), así que el guion quedó como toma 1 en la sección «Para grabar» de la galería. Cuando lo grabe, se cambian los tiempos de `SUBS` en `te-lo-cuenta.mjs` por los de su toma y se agrega su audio.
+
+Imagen: Esperanza pintando y sus manos con el pincel (0 a 6,2 s), el Árbol girando ($127.500), la Media Luna girando ($127.500), el Perro Sentado ($190.000), el Elefante Multicolor ($147.500). El cierre va de 22,6 a 28 s y queda completo y quieto desde los 23,8 s: «Escríbeme por WhatsApp y te aparto el tuyo», «Pintada a pedido · entrega 23 y 24 · cupos limitados», el botón y $127.500.

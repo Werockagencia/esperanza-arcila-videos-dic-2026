@@ -15,6 +15,7 @@ const CAR = [
 const reels = ls('reels', /\.mp4$/);
 const ads = ls('video-anuncios', /\.mp4$/);
 const ADS = [
+  ['ea_ad-esperanza-te-lo-cuenta', 'Esperanza te lo cuenta', '28 s. Ligado a la estrategia: ella cuenta en subtítulos (sin voz clonada) que pinta a mano, la Navidad a $127.500 con entrega 23 y 24, pocos cupos, y pregunta perro o elefante.'],
   ['ea_ad-navidad-c-habla-esperanza', 'Navidad C · habla Esperanza', '26,2 s. Con su voz real de la entrevista y subtítulos grandes: la Navidad en familia, la Media Luna y el Árbol girando, y el cierre con precio y WhatsApp.'],
   ['ea_ad-navidad-a-abre-esperanza', 'Navidad A · abre con Esperanza', '18 s. Pincel en primer plano, sus manos, ella pintando, giro del Árbol y de la Media Luna, cierre con precio y WhatsApp.'],
   ['ea_ad-navidad-b-abre-pieza', 'Navidad B · abre con la pieza', '16,3 s. El Árbol girando, luego Esperanza pintando, giro de la Media Luna y el mismo cierre.'],
