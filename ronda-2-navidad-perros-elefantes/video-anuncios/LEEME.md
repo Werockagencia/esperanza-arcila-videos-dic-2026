@@ -50,3 +50,27 @@ La segunda figura va quieta en los dos para que la prueba sea pareja: el giro 36
 - «Pintada a pedido · entrega 23 y 24 · cupos limitados» depende de lo que confirme el comité sobre los cupos y la fecha límite.
 
 Regenerar: `node fuente/anuncios.mjs [nav-a,nav-b,perros,elefantes] [45,916]`. Las tomas se sacan de `Esperanza Arcila\Carpeta 01` (C0748, C0749, C0744, C0750 y C0745) con el revelado que está en el comentario de `anuncios.mjs`.
+
+## Navidad C · habla Esperanza (26,2 s, con su voz real)
+`ea_ad-navidad-c-habla-esperanza_4x5.mp4` / `_9x16.mp4`. Generador: `fuente/anuncio-voz.mjs`.
+
+Su voz es la de la entrevista del taller (Cam 2, archivos C0016 y C0015), sin voz clonada. Ella aparece en primer plano, recortada del 4K vertical, con los labios en sincronía y subtítulos grandes:
+1. «Me gusta mucho la Navidad. Cuando vivía con mi familia, me encantaba la Navidad.» (C0016, 253,95 a 259,95 s; se quitó «me gustaba mucho»)
+2. «Con mi hermana hacíamos… y adornábamos la casa espectacular.» (C0016, 263,45 a 267,70 s). En «adornábamos» entra la Media Luna girando con $127.500.
+3. «Y por eso me gustan los árboles.» (C0016, 268,25 a 272,05 s), sobre el Árbol girando con $127.500.
+4. «Cuando una persona recibe una de mis obras, yo espero que sienta alegría y emoción.» (C0015, 292,70 a 301,97 s, con dos pausas largas recortadas)
+5. Cierre de 5,6 s: «Te la pinto para esta Navidad», «Pintada a pedido · entrega 23 y 24 · cupos limitados», WhatsApp y $127.500 cada una.
+
+Voz nivelada a −16 LUFS, Lofi Jingle Bells muy bajo debajo y arriba en el cierre. Cada frase se cortó con los tiempos por palabra de Whisper, ejecutado en este equipo.
+
+## Inventario de material con Esperanza hablando (17 de diciembre)
+| Material | Dónde | Duración | Qué dice | Audio |
+|---|---|---|---|---|
+| Entrevista, primer plano vertical 4K (Cam 2) | `Esperanza Arcila\Carpeta 01\Cam 2\C0013` a `C0016` | 318 s, 368 s, 646 s y 448 s | Su historia: empezó en 2011, cuidó a sus padres, «me olvidé de vivir», no importa la edad, pinta emociones, los animales por la selva, cuánto tarda una pieza, la colección de Navidad y la Navidad en familia | Sirve: limpio y cercano. Es el que se usó |
+| Entrevista, plano abierto (Cam A) | `Carpeta 01\C0719` a `C0722` | 144 s, 330 s, 453 s y 424 s | Lo mismo desde otro ángulo | Sirve. Según la transcripción, el audio bueno de micrófono DJI va con esta cámara |
+| Tomas sentada en el sillón | `Carpeta 01\C0713` a `C0718` | 6,5 a 15 s cada una | Planos de presentación | Tiene sonido, pero no se revisó qué dice |
+| Transcripción completa | `Esperanza Arcila\Reels\Transcripcion-entrevista.md` | | Las frases con su tiempo | |
+| 8 reels ya editados con su voz | `Reels\Exportados-v3\R1` a `R8` | 24 a 63 s | R1 Me olvidé de vivir, R2 No importa la edad, R3 A sus 20 años, R4 Pinto emociones, R5 Se me olvida almorzar, R6 Cuánto tarda una pieza, R7 Animales por la selva, R8 Navidad en familia (24,5 s) | Listos para publicar según `LISTOS.txt` |
+| Anuncio de Navidad anterior con su voz | `Reels\Navidad-ad\navidad-v3-corto-b2c.mp4` y `-b2b` | 56 s | Navidad en familia; nombra Papá Noel y renos, que no están en esta campaña | Sirve, pero es largo y no trae precio ni el ángulo «a pedido» |
+
+No hay grabación en la que diga el precio, «pinto a pedido» ni «escríbeme». Para eso están los guiones de la sección «Para grabar» de la galería del comité.
