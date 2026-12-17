@@ -1,0 +1,13 @@
+# Pesados o regenerables
+fotos/recortes/*.png
+fuente/_frames/
+fuente/_rec/
+fuente/_html/
+fuente/_raw-*.mp4
+fuente/_debug/*.jpg
+fuente/_debug/*.png
+# Voz de Esperanza (demo de voz clonada): solo en la copia local, nunca en servicios en línea
+videos/*DEMO*
+*.wav
+*.ogg
+fuente/_qa/demo-label.png

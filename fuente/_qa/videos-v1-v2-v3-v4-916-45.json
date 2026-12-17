@@ -1,0 +1,268 @@
+{
+ "ea_video-01-libreta-arbol_916": [
+  {
+   "t": 3.15,
+   "minFont": 66,
+   "errores": []
+  },
+  {
+   "t": 6.75,
+   "minFont": 58,
+   "errores": []
+  },
+  {
+   "t": 10.15,
+   "minFont": 32,
+   "errores": []
+  },
+  {
+   "t": 13.15,
+   "minFont": 64,
+   "errores": []
+  },
+  {
+   "t": 19.75,
+   "minFont": 38,
+   "errores": []
+  }
+ ],
+ "ea_video-01-libreta-arbol_45": [
+  {
+   "t": 3.15,
+   "minFont": 66,
+   "errores": []
+  },
+  {
+   "t": 6.75,
+   "minFont": 58,
+   "errores": []
+  },
+  {
+   "t": 10.15,
+   "minFont": 32,
+   "errores": []
+  },
+  {
+   "t": 13.15,
+   "minFont": 64,
+   "errores": []
+  },
+  {
+   "t": 19.75,
+   "minFont": 38,
+   "errores": []
+  }
+ ],
+ "ea_video-02-cuatro-libretas_916": [
+  {
+   "t": 2.95,
+   "minFont": 64,
+   "errores": []
+  },
+  {
+   "t": 5.55,
+   "minFont": 52,
+   "errores": []
+  },
+  {
+   "t": 8.15,
+   "minFont": 52,
+   "errores": []
+  },
+  {
+   "t": 10.75,
+   "minFont": 52,
+   "errores": []
+  },
+  {
+   "t": 13.35,
+   "minFont": 52,
+   "errores": []
+  },
+  {
+   "t": 16.35,
+   "minFont": 50,
+   "errores": []
+  },
+  {
+   "t": 20.75,
+   "minFont": 38,
+   "errores": []
+  }
+ ],
+ "ea_video-02-cuatro-libretas_45": [
+  {
+   "t": 2.95,
+   "minFont": 64,
+   "errores": []
+  },
+  {
+   "t": 5.55,
+   "minFont": 52,
+   "errores": []
+  },
+  {
+   "t": 8.15,
+   "minFont": 52,
+   "errores": []
+  },
+  {
+   "t": 10.75,
+   "minFont": 52,
+   "errores": []
+  },
+  {
+   "t": 13.35,
+   "minFont": 52,
+   "errores": []
+  },
+  {
+   "t": 16.35,
+   "minFont": 50,
+   "errores": []
+  },
+  {
+   "t": 20.75,
+   "minFont": 38,
+   "errores": []
+  }
+ ],
+ "ea_video-03-juntas-menos_916": [
+  {
+   "t": 3.55,
+   "minFont": 64,
+   "errores": []
+  },
+  {
+   "t": 6.55,
+   "minFont": 62,
+   "errores": []
+  },
+  {
+   "t": 9.15,
+   "minFont": 32,
+   "errores": []
+  },
+  {
+   "t": 11.75,
+   "minFont": 32,
+   "errores": []
+  },
+  {
+   "t": 14.35,
+   "minFont": 32,
+   "errores": []
+  },
+  {
+   "t": 16.95,
+   "minFont": 32,
+   "errores": []
+  },
+  {
+   "t": 21.75,
+   "minFont": 32,
+   "errores": []
+  }
+ ],
+ "ea_video-03-juntas-menos_45": [
+  {
+   "t": 3.55,
+   "minFont": 64,
+   "errores": []
+  },
+  {
+   "t": 6.55,
+   "minFont": 62,
+   "errores": []
+  },
+  {
+   "t": 9.15,
+   "minFont": 32,
+   "errores": []
+  },
+  {
+   "t": 11.75,
+   "minFont": 32,
+   "errores": []
+  },
+  {
+   "t": 14.35,
+   "minFont": 32,
+   "errores": []
+  },
+  {
+   "t": 16.95,
+   "minFont": 32,
+   "errores": []
+  },
+  {
+   "t": 21.75,
+   "minFont": 32,
+   "errores": []
+  }
+ ],
+ "ea_video-04-hecho-a-mano_916": [
+  {
+   "t": 3.25,
+   "minFont": 64,
+   "errores": []
+  },
+  {
+   "t": 6.75,
+   "minFont": 64,
+   "errores": []
+  },
+  {
+   "t": 10.15,
+   "minFont": 48,
+   "errores": []
+  },
+  {
+   "t": 13.55,
+   "minFont": 32,
+   "errores": []
+  },
+  {
+   "t": 16.75,
+   "minFont": 58,
+   "errores": []
+  },
+  {
+   "t": 21.75,
+   "minFont": 38,
+   "errores": []
+  }
+ ],
+ "ea_video-04-hecho-a-mano_45": [
+  {
+   "t": 3.25,
+   "minFont": 64,
+   "errores": []
+  },
+  {
+   "t": 6.75,
+   "minFont": 64,
+   "errores": []
+  },
+  {
+   "t": 10.15,
+   "minFont": 48,
+   "errores": []
+  },
+  {
+   "t": 13.55,
+   "minFont": 32,
+   "errores": []
+  },
+  {
+   "t": 16.75,
+   "minFont": 58,
+   "errores": []
+  },
+  {
+   "t": 21.75,
+   "minFont": 38,
+   "errores": []
+  }
+ ]
+}
