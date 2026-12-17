@@ -22,6 +22,7 @@ export const FECHA_LIMITE = { corta: 'martes 22 de diciembre', hora: '6\u00a0p.\
 export const P = {
   arbol: { n: 'Árbol de Navidad', slug: 'arbol-de-navidad-pintado-a-mano-en-madera', p: 127500, m: '17,5 × 12 cm', sig: 'La esperanza, la vida y los nuevos comienzos.', sym: ['Unión familiar', 'Gratitud', 'Amor', 'Paz'] },
   luna: { n: 'Media Luna Navideña', slug: 'media-luna-navidena-pintada-a-mano-en-madera', p: 127500, m: '16 × 14,5 cm', sig: 'Los ciclos de la vida y la esperanza de un nuevo amanecer.', sym: ['Esperanza', 'Paz', 'Ilusión', 'Gratitud'] },
+  santa: { n: 'Santa Claus', slug: 'santa-claus-pintado-a-mano-en-madera', p: 150000, m: '15,5 × 9 cm', sig: 'La alegría de dar sin esperar nada a cambio.', sym: ['Generosidad', 'Ilusión', 'Familia', 'Alegría'] },
   perro: { n: 'Perro Sentado', slug: 'perro-sentado-pintado-a-mano', p: 190000, m: '15,5 × 16 cm' },
   galgo: { n: 'Galgo', slug: 'galgo-decorativo-pintado-a-mano-en-madera', p: 190000, m: '16 × 20 cm' },
   elefante: { n: 'Elefante', slug: 'elefante-pintado-a-mano-en-madera', p: 150000, m: '18 × 15 cm' },

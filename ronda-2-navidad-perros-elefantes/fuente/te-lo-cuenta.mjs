@@ -1,7 +1,6 @@
 // Ronda 2 · «Esperanza te lo cuenta»: video-anuncio ligado a la estrategia de la semana (Navidad + prueba perro o elefante).
 // Ella «habla» en texto: primera persona, subtítulos grandes al ritmo. SIN voz clonada. Música suave.
-// Cuando Esperanza grabe su voz (sección «Para grabar» de la galería), se cambian los tiempos de SUBS por los de su toma
-// y se agrega el audio en lugar de la música sola. Uso: node te-lo-cuenta.mjs [45,916]
+// Versión definitiva: el texto va en subtítulos, sin voz. Uso: node te-lo-cuenta.mjs [45,916]
 import { spawn, spawnSync } from 'node:child_process';
 import { writeFileSync, mkdirSync, statSync, readdirSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
@@ -22,7 +21,7 @@ const FR = path.resolve(HERE2, '../../fuente/_frames');
 const nF = k => readdirSync(path.join(HERE2, 'recortes')).filter(f => f.startsWith(k + '-360-') && f.endsWith('.webp')).length;
 const LUNA = [1, 2, 3, 4, 5, 6, 8, 11, 12, 13, 14, 15];
 
-// Guion de David (17 dic, comité). Tiempos de cada subtítulo [inicio, fin, texto]: se reemplazan por los de su voz real.
+// Guion de David (17 dic, comité). Tiempos de cada subtítulo [inicio, fin, texto].
 const SUBS = [
   [0.0, 1.9, 'Soy <b>Esperanza Arcila.</b>'],
   [1.9, 4.4, 'Cada pieza la pinto yo, <b>a mano,</b>'],

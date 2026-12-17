@@ -9,7 +9,7 @@ const REEL = [
   ['ea_reel-02-perro-o-elefante', 'Reel 2 · ¿Perro o elefante?', 'Pregunta, Perro Sentado y Galgo girando, Elefante, Elefante Multicolor girando y cierre "Comenta: ¿perro o elefante?". 19 s, sin voz.'],
 ];
 const CAR = [
-  ['c4-regalos-hechos-a-mano', 'Carrusel 4 · Regalos hechos a mano por Esperanza', '7 láminas: portada, proceso, Árbol, detalle del Árbol, Media Luna, lo que incluye y cierre a WhatsApp.'],
+  ['c4-regalos-hechos-a-mano', 'Carrusel 4 · Regalos hechos a mano por Esperanza', '8 láminas: portada, proceso, Árbol, detalle del Árbol, Media Luna, Santa Claus (Papá Noel), lo que incluye y cierre a WhatsApp.'],
   ['c5-perro-o-elefante', 'Carrusel 5 · ¿Perro o elefante?', '5 láminas: pregunta, equipo perro, equipo elefante, votación numerada para comentar y cierre a WhatsApp.'],
 ];
 const reels = ls('reels', /\.mp4$/);

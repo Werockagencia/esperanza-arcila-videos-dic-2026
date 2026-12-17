@@ -8,7 +8,7 @@ Borrador de We Rock. Nada se publica ni se le envía a Esperanza sin el OK de Da
 
 | Pieza | Archivos |
 |---|---|
-| Carrusel 4 · Regalos hechos a mano por Esperanza (7 láminas, 4:5) | `carruseles/c4-regalos-hechos-a-mano/` |
+| Carrusel 4 · Regalos hechos a mano por Esperanza (8 láminas, 4:5) | `carruseles/c4-regalos-hechos-a-mano/` |
 | Carrusel 5 · ¿Perro o elefante? (5 láminas, 4:5) | `carruseles/c5-perro-o-elefante/` |
 | Reel 1 · Navidad hecha a mano (18 s, 9:16, sin voz) | `reels/ea_reel-01-navidad-hecho-a-mano_9x16.mp4` |
 | Reel 2 · ¿Perro o elefante? (19 s, 9:16, sin voz) | `reels/ea_reel-02-perro-o-elefante_9x16.mp4` |

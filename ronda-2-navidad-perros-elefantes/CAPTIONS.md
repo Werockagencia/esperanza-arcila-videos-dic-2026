@@ -4,24 +4,25 @@ Borrador de We Rock del 17 de diciembre de 2026, para el OK de David y de Espera
 Voz de Esperanza: primera persona y tuteo con sus clientas, como en la parrilla. Los captions cierran con WhatsApp y con la fórmula de la parrilla ("los dos enlaces están en el perfil"), sin escribir el número.
 
 **Antes de publicar**
-1. Esperanza pinta a pedido: no hay figuras «listas» ni inventario. Ningún texto promete existencias; el ángulo es «pintada a pedido, cupos limitados». Las piezas de la campaña son las que escogió David: Árbol, Media Luna, perros y elefantes. Confirmar en el comité cuántos cupos puede pintar antes del 23.
+1. Esperanza pinta a pedido: no hay figuras «listas» ni inventario. Ningún texto promete existencias; el ángulo es «pintada a pedido, cupos limitados». Las piezas de la campaña son las que escogió David: Árbol, Media Luna, Santa Claus (Papá Noel, agregado el 17 dic en el comité), perros y elefantes. Confirmar en el comité cuántos cupos puede pintar antes del 23.
 2. La fecha límite de pedidos (**martes 22 de diciembre, 6 p. m.**) es una **propuesta por confirmar en el comité**. Solo aparece en la historia 02 y en su caption. Si cambia, se ajusta en `fuente/r2.mjs` y se regenera esa historia.
-3. Los precios son los de la tienda en vivo el 17 de diciembre: Árbol de Navidad $127.500, Media Luna Navideña $127.500, Perro Sentado $190.000, Galgo $190.000, Elefante $150.000 y Elefante Multicolor $147.500.
+3. Los precios son los de la tienda en vivo el 17 de diciembre: Árbol de Navidad $127.500, Media Luna Navideña $127.500, Santa Claus $150.000, Perro Sentado $190.000, Galgo $190.000, Elefante $150.000 y Elefante Multicolor $147.500.
 4. Estas piezas son orgánicas y acompañan la prueba pagada de perros contra elefantes, pero no la reemplazan. Los comentarios y mensajes que lleguen por aquí se anotan aparte de los que lleguen por anuncios.
 
 ---
 
-## Carrusel 4 · Regalos hechos a mano por Esperanza (7 láminas)
-Archivos: `carruseles/c4-regalos-hechos-a-mano/ea_c4-regalos-hechos-a-mano_01.jpg` a `_07.jpg`
+## Carrusel 4 · Regalos hechos a mano por Esperanza (8 láminas)
+Archivos: `carruseles/c4-regalos-hechos-a-mano/ea_c4-regalos-hechos-a-mano_01.jpg` a `_08.jpg`
 
 **Caption**
 
 Regalos hechos a mano, para esta Navidad.
 
-El Árbol de Navidad y la Media Luna Navideña empiezan como una figura en MDF. Yo las pinto completamente a mano, pincelada por pincelada, con acrílicos, detalles metalizados y escarcha. Por eso no hay dos iguales.
+El Árbol de Navidad, la Media Luna Navideña y Santa Claus empiezan como una figura en MDF. Yo las pinto completamente a mano, pincelada por pincelada, con acrílicos, detalles metalizados y escarcha. Por eso no hay dos iguales.
 
 Árbol de Navidad · $127.500 · 17,5 × 12 cm
 Media Luna Navideña · $127.500 · 16 × 14,5 cm
+Santa Claus · $150.000 · 15,5 × 9 cm
 
 Cada una lleva su base para exhibirla, su certificado de autenticidad firmado por mí y su empaque protegido.
 
@@ -32,16 +33,17 @@ Escríbeme por WhatsApp y la pinto para ti. Los cupos para Navidad son limitados
 #EsperanzaArcila #NavidadHechaAMano #RegalosDeNavidad #DecoraciónNavideña #HechoEnColombia #Cajicá
 
 **Versión corta (Facebook)**
-Árbol de Navidad y Media Luna Navideña, pintados a mano por mí. $127.500 cada uno, con entrega en mano el 23 y 24 en Cajicá, Chía y Bogotá. Escríbeme por WhatsApp.
+Árbol de Navidad, Media Luna Navideña y Santa Claus, pintados a mano y a pedido por mí. Árbol y Media Luna a $127.500, Santa Claus a $150.000, con entrega en mano el 23 y 24 en Cajicá, Chía y Bogotá. Escríbeme por WhatsApp.
 
 **Texto alternativo**
-1. Árbol de Navidad y Media Luna de madera pintados a mano sobre fondo vino, con el texto Regalos hechos a mano por Esperanza.
+1. Árbol de Navidad, Santa Claus y Media Luna de madera pintados a mano sobre fondo vino, con el texto Regalos hechos a mano por Esperanza.
 2. Esperanza Arcila pintando en su taller y un detalle de su mano con el pincel.
 3. Árbol de Navidad de madera color crema con ramas rojas y verdes, 127.500 pesos.
 4. Detalle de las ramas pintadas del árbol y su parte de atrás con puntos dorados.
 5. Media Luna Navideña de madera con guirnalda roja y verde sobre fondo azul de noche, 127.500 pesos.
-6. Lista de lo que incluye la compra: obra original, certificado firmado, base y empaque.
-7. Entrega en mano el 23 y 24 en Cajicá, Chía y Bogotá, con el botón Escríbeme por WhatsApp y el texto La pinto para ti, cupos limitados para Navidad.
+6. Santa Claus (Papá Noel) de madera color crema con gorro rojo y ramas rojas y verdes sobre fondo verde, con la frase La alegría de dar sin esperar nada a cambio, 150.000 pesos.
+7. Lista de lo que incluye la compra: obra original, certificado firmado, base y empaque, con las tres figuras.
+8. Las tres figuras de Navidad y la entrega en mano el 23 y 24 en Cajicá, Chía y Bogotá, con el botón Escríbeme por WhatsApp, el texto La pinto para ti, cupos limitados para Navidad, y los precios: Árbol y Media Luna 127.500 pesos, Santa Claus 150.000 pesos.
 
 ---
 
@@ -113,7 +115,7 @@ Archivos en `historias/`. En `historias/guia-stickers/` está cada historia con 
 | # | Archivo | Sticker que se pone al publicar | Texto del sticker |
 |---|---|---|---|
 | 01 | `ea_historia-01-navidad-encuesta.jpg` | Encuesta | Pregunta: "¿Cuál regalarías?" · Opciones: "Árbol" y "Media Luna" |
-| 02 | `ea_historia-02-navidad-cuenta-regresiva.jpg` | Cuenta regresiva | "Último día para pedir" · fecha: martes 22 de diciembre, 6 p. m. (**por confirmar**) |
+| 02 | `ea_historia-02-navidad-cuenta-regresiva.jpg` | Cuenta regresiva | "Último día para pedir" · fecha: martes 22 de diciembre, 6 p. m. (**por confirmar**). Muestra el Árbol, Santa Claus y la Media Luna. |
 | 03 | `ea_historia-03-navidad-whatsapp.jpg` | Enlace | Enlace al WhatsApp de Esperanza (el mismo del perfil) · texto del botón: "Escríbeme" |
 | 04 | `ea_historia-04-perro-o-elefante-encuesta.jpg` | Encuesta | Pregunta: "¿Cuál va en tu casa?" · Opciones: "Perro" y "Elefante" |
 | 05 | `ea_historia-05-equipo-perro.jpg` | Deslizador de emoji | "¿Cuánto te gusta?" con el emoji de corazón |

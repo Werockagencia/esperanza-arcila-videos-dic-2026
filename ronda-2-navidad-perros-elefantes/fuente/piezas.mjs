@@ -18,15 +18,15 @@ const mitades = H => `<div class="split" style="left:0;width:1080px;clip-path:po
   <div class="split" style="left:0;width:1080px;clip-path:polygon(600px 0,100% 0,100% 100%,480px 100%)">${fondo({ field: EQ.elefante.field, tex: EQ.elefante.tex, spot: [800, H * .62, 900], H })}</div>`;
 const panel = (x, y, w, h, inner) => `<div style="${px({ position: 'absolute', left: x, top: y, width: w, height: h, background: C.cream, 'border-radius': 30, 'box-shadow': '0 30px 60px -30px rgba(30,15,8,.6)' })}"></div>${inner}`;
 
-// ---------------- C4 · Regalos hechos a mano por Esperanza (Navidad, 7 láminas) ----------------
+// ---------------- C4 · Regalos hechos a mano por Esperanza (Navidad, 8 láminas: Papá Noel entra el 17 dic, pedido de David en el comité) ----------------
 function c4() {
-  const N = 7, S = [];
+  const N = 8, S = [];
   S.push(fondo({ field: C.wine, tex: 'arbol', spot: [560, 900, 1100] }) +
     comma(760, -60, 440, 166, C.yellow, .9) + comma(-170, 1210, 380, 14, C.pink, .8) + stars([[960, 560, 46], [90, 640, 30], [1000, 700, 22]], C.gold) +
     brand(64, 56, C.cream) +
     el('note', 'Navidad 2026', { left: 64, top: 150, 'font-size': 62, color: C.gold }) +
     el('h', 'Regalos hechos <i>a mano</i> por Esperanza.', { left: 64, top: 222, width: 960, 'font-size': 104, color: C.cream }) +
-    figura('arbol-01', 350, 1262, 660, -2) + figura('luna-01', 790, 1262, 470, 3));
+    figura('arbol-01', 250, 1262, 600, -3) + figura('luna-01', 845, 1262, 410, 4) + figura('santa-01', 555, 1272, 620, 0));
   S.push(fondo({ tex: 'verde', light: true, spot: [540, 700, 1100] }) +
     comma(800, 1170, 400, 200, C.teal, .85) + spark(980, 330, 44, C.pink) +
     brand(64, 56, C.ink) + cnt(2, N, C.ink) +
@@ -63,22 +63,31 @@ function c4() {
     el('fr', P.luna.sig, { left: 620, top: 520, width: 400, 'font-size': 44, color: C.cream, opacity: .92 }) +
     at(620, 820, pp('', money(P.luna.p), C.cream, NOCHE, true)) +
     el('tx', `${P.luna.m}<br>base incluida`, { left: 620, top: 960, width: 400, 'font-size': 36, color: C.cream, opacity: .9 }));
+  S.push(fondo({ field: C.tealD, tex: 'verde', spot: [770, 760, 1000] }) +
+    comma(-170, 1180, 400, 12, C.pink, .85) + stars([[960, 250, 44], [880, 330, 22], [600, 700, 18]], C.gold) +
+    brand(64, 56, C.cream) + cnt(6, N, C.cream) +
+    el('note', 'Papá Noel, pintado a pedido', { left: 64, top: 150, 'font-size': 58, color: C.gold }) +
+    el('h', 'Santa<br>Claus', { left: 64, top: 222, width: 520, 'font-size': 112, color: C.cream }) +
+    el('fr', P.santa.sig, { left: 64, top: 470, width: 400, 'font-size': 46, color: C.cream, opacity: .92 }) +
+    figura('santa-01', 770, 1262, 900, 2) +
+    at(64, 990, pp('', money(P.santa.p), C.cream, C.tealD)) +
+    el('tx', `${P.santa.m} · base incluida`, { left: 64, top: 1150, 'font-size': 36, color: C.cream, opacity: .9 }));
   S.push(fondo({ tex: 'amarillo', light: true, spot: [540, 1000, 1100] }) +
     comma(-210, 960, 380, 10, C.yellow, .9) + spark(980, 300, 44, C.wine) +
-    brand(64, 56, C.ink) + cnt(6, N, C.ink) +
+    brand(64, 56, C.ink) + cnt(7, N, C.ink) +
     el('note', 'lo que recibes', { left: 64, top: 150, 'font-size': 62, color: C.purple }) +
     el('h', 'Un regalo <i>que no se repite.</i>', { left: 64, top: 222, width: 960, 'font-size': 96, color: C.ink }) +
     list(['Obra original, pintada a mano', 'Certificado de autenticidad firmado por mí', 'Base para exhibirla', 'Empaque protegido'], 64, 460, 960, C.ink, [C.wine, C.teal, C.yellow, C.pink]) +
-    figura('arbol-01', 330, 1262, 470, -3) + figura('luna-01', 760, 1262, 370, 3));
+    figura('arbol-01', 250, 1262, 450, -3) + figura('luna-01', 840, 1262, 340, 4) + figura('santa-01', 550, 1270, 470, 0));
   S.push(fondo({ field: C.ink, tex: 'arbol', texOp: .55, spot: [540, 380, 1100] }) +
-    comma(780, 1170, 400, 200, C.pink, .85) + stars([[980, 200, 40], [110, 230, 26]], C.gold) +
-    brand(64, 56, C.cream) + cnt(7, N, C.cream) +
-    figura('arbol-01', 360, 560, 400, -3) + figura('luna-01', 720, 560, 320, 3) +
+    comma(960, 1300, 300, 200, C.pink, .85) + stars([[980, 200, 40], [110, 230, 26]], C.gold) +
+    brand(64, 56, C.cream) + cnt(8, N, C.cream) +
+    figura('arbol-01', 270, 560, 380, -3) + figura('luna-01', 820, 560, 290, 4) + figura('santa-01', 545, 566, 400, 0) +
     el('h', 'Entrega en mano <i>el 23 y 24.</i>', { left: 64, top: 610, width: 960, 'font-size': 92, color: C.cream }) +
     list(['Cajicá, Chía y Bogotá', 'Fuera de la Sabana, envío en enero como regalo de Año Nuevo'], 64, 820, 960, C.cream, [C.teal, C.yellow]) +
     at(64, 1010, wa('Escríbeme por WhatsApp', C.tealD, C.cream)) +
     el('tx', 'La pinto para ti. Cupos limitados para Navidad.', { left: 64, top: 1150, width: 950, color: C.cream, opacity: .92 }) +
-    el('tx', `${money(P.arbol.p)} cada una`, { left: 64, top: 1230, 'font-size': 36, color: C.gold }));
+    el('tx', `Árbol y Media Luna ${money(P.arbol.p)} · Santa Claus ${money(P.santa.p)}`, { left: 64, top: 1230, 'font-size': 36, color: C.gold }));
   return S;
 }
 
@@ -145,7 +154,7 @@ function historias(g) {
     el('h', 'Última semana <i>para pedir.</i>', { left: 64, top: 372, width: 960, 'font-size': 110, color: C.cream }) +
     el('tx', `Pedidos hasta el ${FECHA_LIMITE.corta}, ${FECHA_LIMITE.hora}`, { left: 64, top: 610, width: 940, 'font-size': 44, color: C.cream }) +
     el('tx', 'Las pinto a pedido. Cupos limitados.', { left: 64, top: 740, width: 940, 'font-size': 40, color: C.gold }) +
-    figura('arbol-01', 360, 1230, 400, -3) + figura('luna-01', 770, 1230, 310, 3) +
+    figura('arbol-01', 250, 1230, 380, -3) + figura('luna-01', 840, 1230, 290, 4) + figura('santa-01', 545, 1236, 400, 0) +
     stk(g, 140, 1270, 800, 240, 'Sticker de CUENTA REGRESIVA<br>' + FECHA_LIMITE.corta + ', ' + FECHA_LIMITE.hora)]);
   out.push(['ea_historia-03-navidad-whatsapp', fondo({ tex: 'mar', light: true, spot: [540, 900, 1200], H }) +
     comma(-170, 300, 400, 14, C.teal, .85) + spark(980, 640, 44, C.wine) +

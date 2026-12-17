@@ -17,9 +17,10 @@ PIEZAS = {
   'galgo': 'galgo-decorativo-pintado-a-mano-en-madera',
   'elefante': 'elefante-pintado-a-mano-en-madera',
   'multicolor': 'elefante-multicolor-pintado-a-mano-en-madera',
+  'santa': 'santa-claus-pintado-a-mano-en-madera',
 }
 # True: suma la separación de color contra la pared (pieza crema); False: solo cierra el contorno y rellena (elefante gris con contorno pintado)
-FILL = {'arbol': True, 'elefante': False}
+FILL = {'arbol': True, 'elefante': False, 'santa': True}
 sess = new_session('isnet-general-use')
 solo = sys.argv[1:]  # opcional: lista de piezas
 
