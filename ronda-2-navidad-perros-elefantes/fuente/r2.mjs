@@ -14,7 +14,7 @@ export const FIG = n => pathToFileURL(path.join(REC, n + '.webp')).href;
 export const SRCF = (slug, i) => pathToFileURL(path.resolve(HERE2, '../../../_fotos-sesion/editadas/productos', slug, 'galeria', `${slug}-0${i}.webp`)).href;
 export const FRAME = (clip, i) => pathToFileURL(path.resolve(HERE2, '../../fuente/_frames', clip, `f-${String(i).padStart(3, '0')}.jpg`)).href;
 
-// Fecha límite de pedidos con entrega a domicilio: POR CONFIRMAR en el comité del 17 dic (propuesta de la estrategia).
+// Fecha límite de pedidos con entrega a domicilio: CONFIRMADA por Esperanza (17 dic, 9:41 p. m.). El domicilio se cobra aparte.
 // Si cambia, se cambia aquí y se regenera la historia 02 (node piezas.mjs h2).
 export const FECHA_LIMITE = { corta: 'martes 22 de diciembre', hora: '6\u00a0p.\u00a0m.' };
 

@@ -47,7 +47,7 @@ La segunda figura va quieta en los dos para que la prueba sea pareja: el giro 36
 - La marca que aparece es la de Esperanza Arcila. No hay marcas de We Rock.
 - Música de Meta Sound Collection: sirve para pautar en Facebook e Instagram, no para otras plataformas. Sin voz, todo el mensaje está en el texto en pantalla.
 - Zonas seguras: en 9:16 el texto está fuera del 14 % de arriba y del 20 % de abajo; en 4:5, a 50 px o más del borde. Control automático sin errores en todos los cierres de escena.
-- «Pintada a mano por mí · a domicilio 23 y 24 · cupos limitados» depende de lo que confirme el comité sobre los cupos y la fecha límite.
+- La fecha límite (martes 22, 6 p. m.) quedó confirmada por Esperanza. El domicilio se cobra aparte: va en el texto del anuncio en Meta, no en pantalla, para no recargar el cierre.
 
 Regenerar: `node fuente/anuncios.mjs [nav-a,nav-b,perros,elefantes] [45,916]`. Las tomas se sacan de `Esperanza Arcila\Carpeta 01` (C0748, C0749, C0744, C0750 y C0745) con el revelado que está en el comentario de `anuncios.mjs`.
 

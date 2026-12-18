@@ -84,7 +84,7 @@ function c4() {
     brand(64, 56, C.cream) + cnt(8, N, C.cream) +
     figura('arbol-01', 270, 560, 380, -3) + figura('luna-01', 820, 560, 290, 4) + figura('santa-01', 545, 566, 400, 0) +
     el('h', 'Entrega<br>a domicilio <i>el 23 y 24.</i>', { left: 64, top: 610, width: 960, 'font-size': 92, color: C.cream }) +
-    list(['Cajicá, Chía y Bogotá', 'Fuera de la Sabana, envío en enero como regalo de Año Nuevo'], 64, 820, 960, C.cream, [C.teal, C.yellow]) +
+    list(['Cajicá, Chía y Bogotá (el domicilio se cobra aparte)', 'Fuera de la Sabana, envío en enero como regalo de Año Nuevo'], 64, 820, 960, C.cream, [C.teal, C.yellow]) +
     at(64, 1010, wa('Escríbeme por WhatsApp', C.tealD, C.cream)) +
     el('tx', 'La pinto para ti. Cupos limitados para Navidad.', { left: 64, top: 1150, width: 950, color: C.cream, opacity: .92 }) +
     el('tx', `Árbol y Media Luna ${money(P.arbol.p)} · Santa Claus ${money(P.santa.p)}`, { left: 64, top: 1230, 'font-size': 36, color: C.gold }));

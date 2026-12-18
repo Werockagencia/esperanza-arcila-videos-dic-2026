@@ -19,8 +19,8 @@ Borrador de We Rock. Nada se publica ni se le envía a Esperanza sin el OK de Da
 ## Datos que se usaron
 
 - **Precios:** los de la tienda en vivo el 17 de diciembre (`catalogo-navidad-2026/data/productos.json`), los mismos de `comite-17-dic/ESTRATEGIA-SEMANA-NAVIDAD.md`. Árbol de Navidad $127.500 (17,5 × 12 cm), Media Luna Navideña $127.500 (16 × 14,5 cm), Perro Sentado $190.000 (15,5 × 16 cm), Galgo $190.000 (16 × 20 cm), Elefante $150.000 (18 × 15 cm), Elefante Multicolor $147.500 (12 × 16 cm).
-- **Entrega:** a domicilio el 23 y 24 de diciembre en Cajicá, Chía y Bogotá. Fuera de la Sabana no se promete nada antes de Navidad: envío en enero como regalo de Año Nuevo.
-- **Fecha límite de pedido:** martes 22 de diciembre, 6 p. m. Es **por confirmar**: es la propuesta de la estrategia y no viene de `LOGISTICA.md`. Solo aparece en la historia 02 y en su sticker. Se cambia en `fuente/r2.mjs` (`FECHA_LIMITE`).
+- **Entrega:** a domicilio el 23 y 24 de diciembre en Cajicá, Chía y Bogotá. Fuera de la Sabana no se promete nada antes de Navidad: envío en enero como regalo de Año Nuevo. El domicilio se cobra aparte (confirmado por Esperanza, 17 dic, 9:41 p. m.).
+- **Fecha límite de pedido:** martes 22 de diciembre, 6 p. m. Está **confirmada por Esperanza** (17 dic, 9:41 p. m.). Aparece en la historia 02 y en su sticker. Se cambia en `fuente/r2.mjs` (`FECHA_LIMITE`).
 - **Proceso y lo que incluye la compra:** tomados de la ficha de cada producto en la tienda (MDF, acrílicos, detalles metalizados y escarcha, base, certificado firmado y empaque).
 - No hay libretas personalizadas, nombres de clientas, teléfonos ni correos en las piezas. Las ventas de la página web no se mencionan.
 
