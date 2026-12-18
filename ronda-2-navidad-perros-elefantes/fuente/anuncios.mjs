@@ -120,7 +120,7 @@ function cierreNav(k, a, b) {
     e('fade', .05, brand(0, 0, C.cream), { left: 64, top: y(0) }) +
     F(.1, figura('arbol-01', 380, y(470), 370, -3)) + F(.2, figura('luna-01', 720, y(470), 290, 3)) +
     T('h', 'Te la pinto <i>para esta Navidad.</i>', .35, { left: 64, top: 500, width: 960, 'font-size': 92, color: C.cream }) +
-    T('tx', 'Pintada a pedido · entrega 23 y 24 · cupos limitados', .6, { left: 64, top: 730, width: 950, 'font-size': 40, color: C.gold }) +
+    T('tx', 'Pintada a mano por mí · a domicilio 23 y 24 · cupos limitados', .6, { left: 64, top: 730, width: 950, 'font-size': 40, color: C.gold }) +
     e('pop', .85, wa('Escríbeme por WhatsApp', C.tealD, C.cream), { left: 64, top: y(870) }) +
     e('pop', 1.05, pp('', money(P.arbol.p) + ' cada una', C.cream, C.ink, true), { left: 64, top: y(1020) }));
 }
@@ -140,7 +140,7 @@ function animal(k, eq) {
     sc(t[3], t[4], clip('a-ella', '50% 22%') + shade, { cut: 1 }),
     capa(t[0], t[3], T('note', 'pintado a mano en Cajicá', .1, { left: 64, top: 880, 'font-size': 62, color: C.gold }) +
       T('h', 'Esto no sale <i>de una fábrica.</i>', .2, { left: 64, top: 955, width: 950, 'font-size': 100, color: C.cream })),
-    capa(t[3], t[4], T('h', 'Lo pinto yo, <i>a pedido.</i>', .05, { left: 64, top: 955, width: 950, 'font-size': 100, color: C.cream })),
+    capa(t[3], t[4], T('h', 'Lo pinto yo, <i>a mano.</i>', .05, { left: 64, top: 955, width: 950, 'font-size': 100, color: C.cream })),
     sc(t[4], t[5], bg({ field: E.field, tex: E.tex, spot: [540, 560, 1000] }) + comma(800, y(-120), 420, 166, eq === 'perro' ? C.teal : C.orange, .85) + spark(960, y(1100), 44, eq === 'perro' ? C.yellow : C.wine) +
       T('note', Q.titulo.toLowerCase(), .05, { left: 64, top: 0, 'font-size': 62, color: E.acc }) +
       T('h', P[Q.heroK].n, .12, { left: 64, top: 70, width: 960, 'font-size': 104, color: E.fg }) +
@@ -157,7 +157,7 @@ function animal(k, eq) {
         ? F(.1, figuraW('perro-01', 340, y(470), 330, -3)) + F(.2, figuraW('galgo-01', 740, y(470), 320, 2))
         : F(.1, figura('elefante-02', 340, y(470), 360, -3)) + F(.2, figuraW('multicolor-01', 740, y(470), 320, 2))) +
       T('h', `¿Equipo ${Q.palabra}? <i>Te lo pinto.</i>`, .35, { left: 64, top: 500, width: 960, 'font-size': 92, color: C.cream }) +
-      T('tx', 'Pintado a pedido · certificado firmado · cupos limitados', .6, { left: 64, top: 730, width: 950, 'font-size': 40, color: C.gold }) +
+      T('tx', 'Pintado a mano por mí · certificado firmado · cupos limitados', .6, { left: 64, top: 730, width: 950, 'font-size': 40, color: C.gold }) +
       e('pop', .85, wa('Escríbeme por WhatsApp', C.tealD, C.cream), { left: 64, top: y(870) }) +
       e('pop', 1.05, pp('', Q.precio, C.cream, C.ink, true), { left: 64, top: y(1020) })),
   ] };

@@ -27,7 +27,7 @@ const shade = `<div class="L" style="background:linear-gradient(180deg,rgba(25,1
 const sc = (a, b, inner, deco = '') => `<section class="sc" data-a="${a}" data-b="${b}">${inner}${deco}</section>`;
 let HH = 1920;
 
-const ENTREGA = ['<b>Llegan el 23 de diciembre</b>', 'En mano el 23 y 24: Cajicá, Chía y Bogotá', 'Resto del país: primera semana de enero'];
+const ENTREGA = ['<b>Llegan el 23 de diciembre</b>', 'A domicilio el 23 y 24: Cajicá, Chía y Bogotá', 'Resto del país: primera semana de enero'];
 const listH = (items, t, x, top, w, color, dots) => T('list', items.map((s, i) => `<div><i style="background:${dots[i % 3]}"></i><span>${s}</span></div>`).join(''), t, { left: x, top, width: w, color });
 
 // Cierre común: entrega honesta + WhatsApp + tienda

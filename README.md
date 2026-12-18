@@ -18,10 +18,10 @@ Vista previa: abrir `index.html` (doble clic; todo es local).
 ### Los 4 videos (alineados con la Fase 1 de `ESTRATEGIA-MARKETING-dic-ene.md` y con los anuncios de `anuncios-libreta-dic-2026`)
 1. **ea_video-01-libreta-arbol**: producto héroe. Libreta Árbol de Navidad: detalle de la portada, portada y contraportada, interior, "Solo 22 libretas" y cierre. Para el anuncio de Navidad.
 2. **ea_video-02-cuatro-libretas**: colección. "4 libretas, $45.000", una escena por mundo, "Elige la tuya" y cierre. Para el anuncio madre.
-3. **ea_video-03-juntas-menos**: combos. Abre con la figura de colibrí real en video; los cuatro combos con precio tachado y precio de combo; cierre "Te confirmo la fecha de tu figura" (las figuras se pintan por pedido).
+3. **ea_video-03-juntas-menos**: combos. Abre con la figura de colibrí real en video; los cuatro combos con precio tachado y precio de combo; cierre "Te confirmo la fecha de tu figura" (cada figura la pinta Esperanza a mano).
 4. **ea_video-04-hecho-a-mano**: Esperanza pintando (sesión de octubre), las cuatro portadas, el interior, "Un año entero por escribir" y cierre. Para remarketing y para enero.
 
-Todos cierran con: llegan el 23 de diciembre, entrega en mano el 23 y 24 en Cajicá, Chía y Bogotá, resto del país la primera semana de enero, "Escríbeme por WhatsApp" y "o pídela en esperanzaarcila.com". En pantalla no hay número de teléfono, ni nombres de clientas, ni libretas personalizadas.
+Todos cierran con: llegan el 23 de diciembre, entrega a domicilio el 23 y 24 en Cajicá, Chía y Bogotá, resto del país la primera semana de enero, "Escríbeme por WhatsApp" y "o pídela en esperanzaarcila.com". En pantalla no hay número de teléfono, ni nombres de clientas, ni libretas personalizadas.
 
 ### Precios y mensajes (los mismos de `anuncios-libreta-dic-2026/datos.js`)
 Libreta $45.000 · 80 hojas · 19 × 14 cm · portada plastificada · solo 22. Combos: Navidad $155.000 (por separado $172.500), Colibrí $175.000 ($195.000), Delfín $193.000 ($215.000), Dinosaurio $193.000 ($215.000). **Por confirmar con Esperanza**: el precio de $45.000 (la tienda tiene $45.000 y $55.000 según las hojas), los precios redondos de los combos y qué figuras tiene listas.

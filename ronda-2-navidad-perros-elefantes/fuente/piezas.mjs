@@ -66,7 +66,7 @@ function c4() {
   S.push(fondo({ field: C.tealD, tex: 'verde', spot: [770, 760, 1000] }) +
     comma(-170, 1180, 400, 12, C.pink, .85) + stars([[960, 250, 44], [880, 330, 22], [600, 700, 18]], C.gold) +
     brand(64, 56, C.cream) + cnt(6, N, C.cream) +
-    el('note', 'Papá Noel, pintado a pedido', { left: 64, top: 150, 'font-size': 58, color: C.gold }) +
+    el('note', 'Papá Noel, pintado a mano por mí', { left: 64, top: 150, 'font-size': 58, color: C.gold }) +
     el('h', 'Santa<br>Claus', { left: 64, top: 222, width: 520, 'font-size': 112, color: C.cream }) +
     el('fr', P.santa.sig, { left: 64, top: 470, width: 400, 'font-size': 46, color: C.cream, opacity: .92 }) +
     figura('santa-01', 770, 1262, 900, 2) +
@@ -83,7 +83,7 @@ function c4() {
     comma(960, 1300, 300, 200, C.pink, .85) + stars([[980, 200, 40], [110, 230, 26]], C.gold) +
     brand(64, 56, C.cream) + cnt(8, N, C.cream) +
     figura('arbol-01', 270, 560, 380, -3) + figura('luna-01', 820, 560, 290, 4) + figura('santa-01', 545, 566, 400, 0) +
-    el('h', 'Entrega en mano <i>el 23 y 24.</i>', { left: 64, top: 610, width: 960, 'font-size': 92, color: C.cream }) +
+    el('h', 'Entrega<br>a domicilio <i>el 23 y 24.</i>', { left: 64, top: 610, width: 960, 'font-size': 92, color: C.cream }) +
     list(['Cajicá, Chía y Bogotá', 'Fuera de la Sabana, envío en enero como regalo de Año Nuevo'], 64, 820, 960, C.cream, [C.teal, C.yellow]) +
     at(64, 1010, wa('Escríbeme por WhatsApp', C.tealD, C.cream)) +
     el('tx', 'La pinto para ti. Cupos limitados para Navidad.', { left: 64, top: 1150, width: 950, color: C.cream, opacity: .92 }) +
@@ -130,7 +130,7 @@ function c5() {
     brand(64, 56, C.cream) + cnt(5, N, C.cream) +
     figuraW('perro-01', 175, 470, 250, -3) + figuraW('galgo-01', 420, 470, 230, 2) + figuraW('elefante-02', 655, 470, 200, -2) + figuraW('multicolor-01', 890, 470, 240, 3) +
     el('h', 'Escríbeme <i>perro</i> o <i>elefante.</i>', { left: 64, top: 530, width: 960, 'font-size': 92, color: C.cream }) +
-    el('tx', 'La pinto a pedido: te muestro la pieza por todos sus lados y te digo el día en que te la entrego.', { left: 64, top: 740, width: 950, color: C.cream, opacity: .92 }) +
+    el('tx', 'La pinto yo, a mano: te muestro la pieza por todos sus lados y te digo el día en que te la entrego.', { left: 64, top: 740, width: 950, color: C.cream, opacity: .92 }) +
     at(64, 950, wa('Escríbeme por WhatsApp', C.tealD, C.cream)) +
     el('tx', 'Pintadas a mano en Cajicá · certificado firmado', { left: 64, top: 1110, width: 950, 'font-size': 36, color: C.gold }));
   return S;
@@ -150,16 +150,16 @@ function historias(g) {
     stk(g, 190, 1320, 700, 200, 'Sticker de ENCUESTA<br>Árbol · Media Luna')]);
   out.push(['ea_historia-02-navidad-cuenta-regresiva', fondo({ field: NOCHE, tex: 'mar', spot: [540, 980, 1100], H }) +
     stars([[960, 330, 40], [860, 420, 18], [110, 820, 30], [990, 900, 22]], C.gold) + comma(800, 1660, 380, 196, C.teal, .8) +
-    el('note', 'entrega en mano el 23 y 24', { left: 64, top: 300, 'font-size': 60, color: C.gold }) +
+    el('note', 'entrega a domicilio el 23 y 24', { left: 64, top: 300, 'font-size': 60, color: C.gold }) +
     el('h', 'Última semana <i>para pedir.</i>', { left: 64, top: 372, width: 960, 'font-size': 110, color: C.cream }) +
     el('tx', `Pedidos hasta el ${FECHA_LIMITE.corta}, ${FECHA_LIMITE.hora}`, { left: 64, top: 610, width: 940, 'font-size': 44, color: C.cream }) +
-    el('tx', 'Las pinto a pedido. Cupos limitados.', { left: 64, top: 740, width: 940, 'font-size': 40, color: C.gold }) +
+    el('tx', 'Las pinto yo, a mano. Cupos limitados.', { left: 64, top: 740, width: 940, 'font-size': 40, color: C.gold }) +
     figura('arbol-01', 250, 1230, 380, -3) + figura('luna-01', 840, 1230, 290, 4) + figura('santa-01', 545, 1236, 400, 0) +
     stk(g, 140, 1270, 800, 240, 'Sticker de CUENTA REGRESIVA<br>' + FECHA_LIMITE.corta + ', ' + FECHA_LIMITE.hora)]);
   out.push(['ea_historia-03-navidad-whatsapp', fondo({ tex: 'mar', light: true, spot: [540, 900, 1200], H }) +
     comma(-170, 300, 400, 14, C.teal, .85) + spark(980, 640, 44, C.wine) +
     el('note', 'Cajicá, Chía y Bogotá', { left: 64, top: 300, 'font-size': 62, color: C.tealD }) +
-    el('h', 'Te la entrego <i>en mano.</i>', { left: 64, top: 372, width: 960, 'font-size': 110, color: C.ink }) +
+    el('h', 'Te la entrego <i>a domicilio.</i>', { left: 64, top: 372, width: 960, 'font-size': 110, color: C.ink }) +
     figura('luna-02', 560, 1130, 520, 2) +
     at(64, 1160, pp('Media Luna', money(P.luna.p), NOCHE, C.cream, true)) +
     at(64, 1300, wa('Escríbeme por WhatsApp', C.tealD, C.cream)) +

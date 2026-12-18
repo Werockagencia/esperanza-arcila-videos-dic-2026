@@ -20,17 +20,17 @@ Junto a cada video hay un `.jpg` con el cuadro del cierre para revisar.
 4. 5,1 a 6,0 s: otro primer plano del pincel. «Con certificado firmado por mí».
 5. 6,0 a 9,4 s: giro 360 del Árbol de Navidad, $127.500, 17,5 × 12 cm.
 6. 9,4 a 12,9 s: giro 360 de la Media Luna Navideña, $127.500, 16 × 14,5 cm.
-7. 12,9 a 18,0 s: cierre con la marca Esperanza Arcila, «Te la pinto para esta Navidad», «Pintada a pedido · entrega 23 y 24 · cupos limitados», botón «Escríbeme por WhatsApp» y «$127.500 cada una». Queda quieto más de 3 s para leerlo.
+7. 12,9 a 18,0 s: cierre con la marca Esperanza Arcila, «Te la pinto para esta Navidad», «Pintada a mano por mí · a domicilio 23 y 24 · cupos limitados», botón «Escríbeme por WhatsApp» y «$127.500 cada una». Queda quieto más de 3 s para leerlo.
 
 **Navidad B (16,3 s)**: abre con el Árbol girando, «Pintado a mano», con su precio desde el segundo 0,9. Sigue con las mismas tomas de Esperanza, el giro de la Media Luna y el mismo cierre.
 
 **Perros y elefantes (16,3 s, Merry Merry, cortes en negras de 95,75 bpm = 0,63 s)**: misma estructura en los dos, solo cambia el animal.
 1. 0 a 1,9 s: pincel en primer plano. «pintado a mano en Cajicá · Esto no sale de una fábrica».
 2. 1,9 a 3,1 s: dos cortes de sus manos.
-3. 3,1 a 4,4 s: Esperanza pintando. «Lo pinto yo, a pedido».
+3. 3,1 a 4,4 s: Esperanza pintando. «Lo pinto yo, a mano».
 4. 4,4 a 8,1 s: giro 360 de la figura principal con su etiqueta de precio y medida.
 5. 8,1 a 10,7 s: la segunda figura con su etiqueta.
-6. 10,7 a 16,3 s: cierre «¿Equipo perro/elefante? Te lo pinto», «Pintado a pedido · certificado firmado · cupos limitados», WhatsApp y precio.
+6. 10,7 a 16,3 s: cierre «¿Equipo perro/elefante? Te lo pinto», «Pintado a mano por mí · certificado firmado · cupos limitados», WhatsApp y precio.
 
 | | Perros | Elefantes |
 |---|---|---|
@@ -47,7 +47,7 @@ La segunda figura va quieta en los dos para que la prueba sea pareja: el giro 36
 - La marca que aparece es la de Esperanza Arcila. No hay marcas de We Rock.
 - Música de Meta Sound Collection: sirve para pautar en Facebook e Instagram, no para otras plataformas. Sin voz, todo el mensaje está en el texto en pantalla.
 - Zonas seguras: en 9:16 el texto está fuera del 14 % de arriba y del 20 % de abajo; en 4:5, a 50 px o más del borde. Control automático sin errores en todos los cierres de escena.
-- «Pintada a pedido · entrega 23 y 24 · cupos limitados» depende de lo que confirme el comité sobre los cupos y la fecha límite.
+- «Pintada a mano por mí · a domicilio 23 y 24 · cupos limitados» depende de lo que confirme el comité sobre los cupos y la fecha límite.
 
 Regenerar: `node fuente/anuncios.mjs [nav-a,nav-b,perros,elefantes] [45,916]`. Las tomas se sacan de `Esperanza Arcila\Carpeta 01` (C0748, C0749, C0744, C0750 y C0745) con el revelado que está en el comentario de `anuncios.mjs`.
 
@@ -59,7 +59,7 @@ Su voz es la de la entrevista del taller (Cam 2, archivos C0016 y C0015), sin vo
 2. «Con mi hermana hacíamos… y adornábamos la casa espectacular.» (C0016, 263,45 a 267,70 s). En «adornábamos» entra la Media Luna girando con $127.500.
 3. «Y por eso me gustan los árboles.» (C0016, 268,25 a 272,05 s), sobre el Árbol girando con $127.500.
 4. «Cuando una persona recibe una de mis obras, yo espero que sienta alegría y emoción.» (C0015, 292,70 a 301,97 s, con dos pausas largas recortadas)
-5. Cierre de 5,6 s: «Te la pinto para esta Navidad», «Pintada a pedido · entrega 23 y 24 · cupos limitados», WhatsApp y $127.500 cada una.
+5. Cierre de 5,6 s: «Te la pinto para esta Navidad», «Pintada a mano por mí · a domicilio 23 y 24 · cupos limitados», WhatsApp y $127.500 cada una.
 
 Voz nivelada a −16 LUFS, Lofi Jingle Bells muy bajo debajo y arriba en el cierre. Cada frase se cortó con los tiempos por palabra de Whisper, ejecutado en este equipo.
 
@@ -71,13 +71,13 @@ Voz nivelada a −16 LUFS, Lofi Jingle Bells muy bajo debajo y arriba en el cier
 | Tomas sentada en el sillón | `Carpeta 01\C0713` a `C0718` | 6,5 a 15 s cada una | Planos de presentación | Tiene sonido, pero no se revisó qué dice |
 | Transcripción completa | `Esperanza Arcila\Reels\Transcripcion-entrevista.md` | | Las frases con su tiempo | |
 | 8 reels ya editados con su voz | `Reels\Exportados-v3\R1` a `R8` | 24 a 63 s | R1 Me olvidé de vivir, R2 No importa la edad, R3 A sus 20 años, R4 Pinto emociones, R5 Se me olvida almorzar, R6 Cuánto tarda una pieza, R7 Animales por la selva, R8 Navidad en familia (24,5 s) | Listos para publicar según `LISTOS.txt` |
-| Anuncio de Navidad anterior con su voz | `Reels\Navidad-ad\navidad-v3-corto-b2c.mp4` y `-b2b` | 56 s | Navidad en familia; nombra Papá Noel y renos, que no están en esta campaña | Sirve, pero es largo y no trae precio ni el ángulo «a pedido» |
+| Anuncio de Navidad anterior con su voz | `Reels\Navidad-ad\navidad-v3-corto-b2c.mp4` y `-b2b` | 56 s | Navidad en familia; nombra Papá Noel y renos, que no están en esta campaña | Sirve, pero es largo y no trae precio ni el ángulo «pintada a mano por mí» |
 
-No hay grabación en la que diga el precio, «pinto a pedido» ni «escríbeme». Esperanza no va a grabar tomas nuevas (David, 17 dic, 3:58 p. m.).
+No hay grabación en la que diga el precio, «a domicilio» ni «escríbeme». Esperanza no va a grabar tomas nuevas (David, 17 dic, 3:58 p. m.).
 
 ## Esperanza te lo cuenta (28 s, ligado a la estrategia)
 `ea_ad-esperanza-te-lo-cuenta_4x5.mp4` / `_9x16.mp4`. Generador: `fuente/te-lo-cuenta.mjs`. Lo pidió David en el comité del 17 de diciembre.
 
 Ella «habla» en texto, en primera persona, con subtítulos grandes al ritmo. Va sin voz clonada y con música suave. Es la versión definitiva: su texto va en subtítulos, sin voz.
 
-Imagen: Esperanza pintando y sus manos con el pincel (0 a 6,2 s), el Árbol girando ($127.500), la Media Luna girando ($127.500), el Perro Sentado ($190.000), el Elefante Multicolor ($147.500). El cierre va de 22,6 a 28 s y queda completo y quieto desde los 23,8 s: «Escríbeme por WhatsApp y te aparto el tuyo», «Pintada a pedido · entrega 23 y 24 · cupos limitados», el botón y $127.500.
+Imagen: Esperanza pintando y sus manos con el pincel (0 a 6,2 s), el Árbol girando ($127.500), la Media Luna girando ($127.500), el Perro Sentado ($190.000), el Elefante Multicolor ($147.500). El cierre va de 22,6 a 28 s y queda completo y quieto desde los 23,8 s: «Escríbeme por WhatsApp y te aparto el tuyo», «Pintada a mano por mí · a domicilio 23 y 24 · cupos limitados», el botón y $127.500.

@@ -53,10 +53,10 @@ const R = {
       T('chips', '<span>Obra original</span><span>Certificado firmado</span><span>Base para exhibir</span>', .7, { left: 64, top: 990, width: 960, color: C.ink })),
     sc(14.2, 18, bg({ field: C.ink, tex: 'arbol', texOp: .55, spot: [540, 200, 1100] }) + comma(780, y(1080), 400, 200, C.pink, .85) + stars([[980, 40, 40]], C.gold) +
       F(.05, figura('arbol-01', 360, y(400), 380, -3)) + F(.15, figura('luna-01', 720, y(400), 300, 3)) +
-      T('h', 'Entrega en mano <i>el 23 y 24.</i>', .35, { left: 64, top: 450, width: 960, 'font-size': 92, color: C.cream }) +
-      T('tx', 'Cajicá, Chía y Bogotá · pintadas a pedido, cupos limitados', .55, { left: 64, top: 660, width: 950, color: C.gold }) +
-      e('pop', .8, wa('Escríbeme por WhatsApp', C.tealD, C.cream), { left: 64, top: y(800) }) +
-      e('pop', 1.1, pp('', money(P.arbol.p) + ' cada una', C.cream, C.ink, true), { left: 64, top: y(960) })),
+      T('h', 'Entrega<br>a domicilio <i>el 23 y 24.</i>', .35, { left: 64, top: 450, width: 960, 'font-size': 92, color: C.cream }) +
+      T('tx', 'Cajicá, Chía y Bogotá · pintadas a mano por mí, cupos limitados', .55, { left: 64, top: 685, width: 950, color: C.gold }) +
+      e('pop', .8, wa('Escríbeme por WhatsApp', C.tealD, C.cream), { left: 64, top: y(840) }) +
+      e('pop', 1.1, pp('', money(P.arbol.p) + ' cada una', C.cream, C.ink, true), { left: 64, top: y(1000) })),
   ] },
   r2: { slug: 'ea_reel-02-perro-o-elefante', music: 'Merry Merry.mp4', ms: 40, dur: 19, scenes: () => [
     sc(0, 3, mitades +
@@ -87,7 +87,7 @@ const R = {
     sc(15.6, 19, bg({ field: C.ink, tex: 'mar', texOp: .55, spot: [540, 200, 1100] }) + comma(780, y(1080), 400, 200, C.purple, .9) + spark(990, y(380), 40, C.yellow) +
       F(.05, figuraW('perro-01', 175, y(330), 250, -3)) + F(.1, figuraW('galgo-01', 420, y(330), 230, 2)) + F(.15, figuraW('elefante-02', 655, y(330), 200, -2)) + F(.2, figuraW('multicolor-01', 890, y(330), 240, 3)) +
       T('h', 'Comenta: <i>¿perro o elefante?</i>', .35, { left: 64, top: 390, width: 960, 'font-size': 96, color: C.cream }) +
-      T('tx', 'O escríbeme: lo pinto a pedido para ti.', .55, { left: 64, top: 610, width: 950, color: C.gold }) +
+      T('tx', 'O escríbeme: lo pinto a mano para ti.', .55, { left: 64, top: 610, width: 950, color: C.gold }) +
       e('pop', .8, wa('Escríbeme por WhatsApp', C.tealD, C.cream), { left: 64, top: y(740) }) +
       T('tx', 'Pintadas a mano en Cajicá · certificado firmado', 1.0, { left: 64, top: 900, width: 950, 'font-size': 36, color: C.cream, opacity: .9 })),
   ] },

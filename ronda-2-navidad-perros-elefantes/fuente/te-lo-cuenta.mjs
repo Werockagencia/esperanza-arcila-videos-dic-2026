@@ -28,7 +28,7 @@ const SUBS = [
   [4.4, 6.2, '<b>pincelada por pincelada.</b>'],
   [6.2, 9.2, 'Esta Navidad te pinto <b>el Árbol o la Media Luna</b>'],
   [9.2, 11.4, 'por <b>$127.500</b>'],
-  [11.4, 13.8, 'y te los entrego <b>el 23 y 24.</b>'],
+  [11.4, 13.8, 'y te los entrego <b>a domicilio el 23 y 24.</b>'],
   [13.8, 16.6, 'Son pocos cupos, porque <b>cada una la pinto para ti.</b>'],
   [16.6, 18.4, '¿Y tú?'],
   [18.4, 22.6, '¿Eres de <b>perro</b> o de <b>elefante?</b>'],
@@ -75,7 +75,7 @@ function escenas(k) {
       e('fade', .05, brand(0, 0, C.cream), { left: 64, top: y(0) }) +
       F(.1, figura('arbol-01', 380, y(470), 370, -3)) + F(.2, figura('luna-01', 720, y(470), 290, 3)) +
       Tx('h', 'Escríbeme por WhatsApp <i>y te aparto el tuyo.</i>', .3, { left: 64, top: 500, width: 960, 'font-size': 88, color: C.cream }) +
-      Tx('tx', 'Pintada a pedido · entrega 23 y 24 · cupos limitados', .6, { left: 64, top: 730, width: 950, 'font-size': 40, color: C.gold }) +
+      Tx('tx', 'Pintada a mano por mí · a domicilio 23 y 24 · cupos limitados', .6, { left: 64, top: 730, width: 950, 'font-size': 40, color: C.gold }) +
       e('pop', .85, wa('Escríbeme por WhatsApp', C.tealD, C.cream), { left: 64, top: y(870) }) +
       e('pop', 1.05, pp('', money(P.arbol.p), C.cream, C.ink, true), { left: 64, top: y(1020) })),
   ];

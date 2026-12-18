@@ -1,4 +1,51 @@
 {
+ "ea_ad-navidad-c-habla-esperanza_4x5": [
+  {
+   "t": 1.7,
+   "minFont": 999,
+   "errores": []
+  },
+  {
+   "t": 5.03,
+   "minFont": 999,
+   "errores": []
+  },
+  {
+   "t": 7.13,
+   "minFont": 999,
+   "errores": []
+  },
+  {
+   "t": 9.28,
+   "minFont": 64,
+   "errores": []
+  },
+  {
+   "t": 13.08,
+   "minFont": 64,
+   "errores": []
+  },
+  {
+   "t": 15.78,
+   "minFont": 999,
+   "errores": []
+  },
+  {
+   "t": 17.93,
+   "minFont": 999,
+   "errores": []
+  },
+  {
+   "t": 20.45,
+   "minFont": 999,
+   "errores": []
+  },
+  {
+   "t": 26.05,
+   "minFont": 36,
+   "errores": []
+  }
+ ],
  "ea_ad-navidad-c-habla-esperanza_9x16": [
   {
    "t": 1.7,

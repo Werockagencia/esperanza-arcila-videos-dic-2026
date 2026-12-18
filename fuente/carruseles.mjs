@@ -8,7 +8,7 @@ const cnt = (i, n, color) => el('num', `${i}/${n}`, { right: 64, top: 70, color 
 const card = (src, x, y, w, h, rot = 0, pos = 'center') => `<div class="card" style="${px({ left: x, top: y, width: w, height: h, transform: `rotate(${rot}deg)` })}"><div class="im" style="background-image:url('${src}');background-position:${pos}"></div></div>`;
 const photo = (src, o) => `<div class="photo" style="${px(o)};background-image:url('${src}')"></div>`;
 
-const ENTREGA = ['<b>Llegan el 23 de diciembre</b>', 'En mano el 23 y 24: Cajicá, Chía y Bogotá', 'Resto del país: primera semana de enero'];
+const ENTREGA = ['<b>Llegan el 23 de diciembre</b>', 'A domicilio el 23 y 24: Cajicá, Chía y Bogotá', 'Resto del país: primera semana de enero'];
 const list = (items, x, y, w, color, dots) => `<div class="list" style="${px({ left: x, top: y, width: w, color })}">${items.map((t, i) => `<div><i style="background:${dots[i % dots.length]}"></i><span>${t}</span></div>`).join('')}</div>`;
 
 // ---------------- C1 · 4 libretas, $45.000 ----------------
@@ -129,7 +129,7 @@ function c3() {
     brand(64, 56, C.cream) + cnt(5, N, C.cream) +
     ORDEN.map((k, i) => libreta(LIB[k].f + '-portada', 66 + i * 240, 160 + (i % 2) * 26, 220, [-6, 3, -3, 6][i])).join('') +
     el('h', '$45.000 <i>cada una.</i>', { left: 64, top: 520, 'font-size': 104, color: C.cream }) +
-    list(['<b>Solo 22 libretas</b>, llegan el 23 de diciembre', 'En mano el 23 y 24: Cajicá, Chía y Bogotá', 'Resto del país: primera semana de enero'], 64, 660, 950, C.cream, [C.teal, C.pink, C.yellow]) +
+    list(['<b>Solo 22 libretas</b>, llegan el 23 de diciembre', 'A domicilio el 23 y 24: Cajicá, Chía y Bogotá', 'Resto del país: primera semana de enero'], 64, 660, 950, C.cream, [C.teal, C.pink, C.yellow]) +
     `<div style="${px({ position: 'absolute', left: 64, top: 900 })}">${wa('Escríbeme por WhatsApp', C.tealD, C.cream)}</div>` +
     el('tx', 'o pídela en <b>esperanzaarcila.com</b>', { left: 64, top: 1050, color: C.cream, opacity: .9 }));
   return S;

@@ -1,4 +1,56 @@
 {
+ "ea_ad-esperanza-te-lo-cuenta_4x5": [
+  {
+   "t": 1.75,
+   "minFont": 999,
+   "errores": []
+  },
+  {
+   "t": 4.25,
+   "minFont": 999,
+   "errores": []
+  },
+  {
+   "t": 6.05,
+   "minFont": 999,
+   "errores": []
+  },
+  {
+   "t": 9.05,
+   "minFont": 64,
+   "errores": []
+  },
+  {
+   "t": 11.25,
+   "minFont": 64,
+   "errores": []
+  },
+  {
+   "t": 13.65,
+   "minFont": 64,
+   "errores": []
+  },
+  {
+   "t": 16.45,
+   "minFont": 64,
+   "errores": []
+  },
+  {
+   "t": 18.25,
+   "minFont": 64,
+   "errores": []
+  },
+  {
+   "t": 22.45,
+   "minFont": 64,
+   "errores": []
+  },
+  {
+   "t": 27.85,
+   "minFont": 36,
+   "errores": []
+  }
+ ],
  "ea_ad-esperanza-te-lo-cuenta_9x16": [
   {
    "t": 1.75,

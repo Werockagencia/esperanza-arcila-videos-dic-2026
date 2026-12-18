@@ -89,7 +89,7 @@ function escenas(k) {
       e('fade', .05, brand(0, 0, C.cream), { left: 64, top: y(0) }) +
       F(.1, figura('arbol-01', 380, y(470), 370, -3)) + F(.2, figura('luna-01', 720, y(470), 290, 3)) +
       Tx('h', 'Te la pinto <i>para esta Navidad.</i>', .35, { left: 64, top: 500, width: 960, 'font-size': 92, color: C.cream }) +
-      Tx('tx', 'Pintada a pedido · entrega 23 y 24 · cupos limitados', .6, { left: 64, top: 730, width: 950, 'font-size': 40, color: C.gold }) +
+      Tx('tx', 'Pintada a mano por mí · a domicilio 23 y 24 · cupos limitados', .6, { left: 64, top: 730, width: 950, 'font-size': 40, color: C.gold }) +
       e('pop', .85, wa('Escríbeme por WhatsApp', C.tealD, C.cream), { left: 64, top: y(870) }) +
       e('pop', 1.05, pp('', money(P.arbol.p) + ' cada una', C.cream, C.ink, true), { left: 64, top: y(1020) })),
   ];
